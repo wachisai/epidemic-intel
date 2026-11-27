@@ -1,0 +1,17 @@
+# Core analytics. Everything in src/ except api.py runs on these three.
+pydantic>=2.7
+numpy>=1.26
+scipy>=1.11
+
+# HTTP API
+fastapi>=0.111
+uvicorn[standard]>=0.30
+
+# Dashboard
+streamlit>=1.36
+altair>=5.3
+pandas>=2.2
+
+# Development
+pytest>=8.0
+httpx>=0.27
